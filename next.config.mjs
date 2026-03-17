@@ -1,6 +1,6 @@
-import type { NextConfig } from "next";
 
-const nextConfig: NextConfig = {
+
+const nextConfig = {
   // Enable static export for template previews
   // output: 'export', // Uncomment when building static template exports
 };
