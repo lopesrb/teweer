@@ -1,8 +1,11 @@
 
 
 const nextConfig = {
-  // Enable static export for template previews
-  // output: 'export', // Uncomment when building static template exports
+  output: "export",
+  trailingSlash: true,
+  images: {
+    unoptimized: true,
+  },
 };
 
 export default nextConfig;
